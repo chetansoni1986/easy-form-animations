@@ -1,0 +1,64 @@
+{
+  "name": "easy-form-animations",
+  "version": "0.1.0",
+  "description": "A gentle animation library for React forms & buttons - smooth, accessible animations without complexity",
+  "main": "./dist/index.js",
+  "module": "./dist/index.mjs",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.mjs",
+      "require": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "keywords": [
+    "react",
+    "animation",
+    "framer-motion",
+    "typescript",
+    "ui-library",
+    "form-components",
+    "accessibility",
+    "components"
+  ],
+  "author": "Chetan Soni <chetansoni1986@example.com>",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/chetansoni1986/easy-form-animations.git"
+  },
+  "homepage": "https://github.com/chetansoni1986/easy-form-animations#readme",
+  "bugs": {
+    "url": "https://github.com/chetansoni1986/easy-form-animations/issues"
+  },
+  "scripts": {
+    "build": "tsup",
+    "prepublishOnly": "npm run build"
+  },
+  "peerDependencies": {
+    "clsx": ">=2.0.0",
+    "framer-motion": ">=11.0.0",
+    "react": ">=18.0.0",
+    "react-dom": ">=18.0.0"
+  },
+  "dependencies": {},
+  "devDependencies": {
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "@typescript-eslint/eslint-plugin": "^8",
+    "@typescript-eslint/parser": "^8",
+    "clsx": "^2.1.1",
+    "eslint": "^9",
+    "framer-motion": "^12.23.20",
+    "react": "19.1.0",
+    "react-dom": "19.1.0",
+    "typescript": "^5",
+    "tsup": "^8.5.0"
+  }
+}
