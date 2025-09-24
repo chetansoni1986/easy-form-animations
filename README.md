@@ -2,8 +2,6 @@
 
 A gentle animation library for React forms & buttons - smooth, accessible animations without complexity.
 
-[![npm version](https://badge.fury.io/js/easy-form-animations.svg)](https://www.npmjs.com/package/easy-form-animations)
-[![Bundle Size](https://img.shields.io/bundlephobia/minzip/easy-form-animations)](https://bundlephobia.com/package/easy-form-animations)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 
 ## ✨ Features
